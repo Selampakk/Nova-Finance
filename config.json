@@ -1,0 +1,130 @@
+{
+  "donem_tetikleyici": {
+    "donem_modu": "pencereli_gelir",
+    "min_aylik_tutar": 10000.0,
+    "birlestirme_pencere_gun": 5,
+    "gonderici_filtreleri": [
+      "Örnek Gönderici"
+    ],
+    "gonderici_filtresi_aktif": false,
+    "varsayilan_hedef_gun": 24,
+    "devreden_bakiye_hedefe_dahil": false
+  },
+  "kendi_isimlerim": [
+    "Adınız Soyadınız"
+  ],
+  "yatirim_anahtar_kelimeleri": [
+    "AK YATIRIM",
+    "ESNEK BİRİKİM",
+    "ESNEK BIRIKIM",
+    "MİDAS",
+    "MIDAS",
+    "YATIRIM",
+    "FON ALIM",
+    "FON SATIM",
+    "FON SATIŞ",
+    "HİSSE",
+    "MENKUL",
+    "BORSA",
+    "HALKA ARZ",
+    "TEMETTÜ",
+    "YAT. HES",
+    "BES "
+  ],
+  "kredi_karti_anahtar_kelimeleri": [
+    "KREDİ KARTI",
+    "KREDI KARTI",
+    "KK BORÇ",
+    "KK BORC",
+    "KART BORÇ",
+    "KART BORC"
+  ],
+  "kategori_kurallari": {
+    "Market": [
+      "MJET",
+      "MİGROS",
+      "MIGROS",
+      "ATAKLAR",
+      "BİM",
+      "BIM",
+      "A101",
+      "ŞOK",
+      "SOK",
+      "KARADENIZ",
+      "KARADENİZ",
+      "MARKET"
+    ],
+    "Yeme-İçme & Kafe": [
+      "SAMDAN",
+      "ŞAMDAN",
+      "AS HAN",
+      "MCDONALDS",
+      "HARVELS",
+      "ANGEL CAFE",
+      "SIMIT",
+      "SİMİT",
+      "RADYOPUB",
+      "COFFEE",
+      "CAFE",
+      "YEMEK",
+      "PİZZA",
+      "PIZZA",
+      "DOMINO",
+      "YEMEKSEPET"
+    ],
+    "Alışveriş & Kişisel": [
+      "N11",
+      "TRENDYOL",
+      "HEPSIBURADA",
+      "AMAZON",
+      "GRATIS",
+      "GRATİS",
+      "KOÇTAŞ",
+      "KOCTAS",
+      "CAVUSOGLU",
+      "LCW",
+      "DEFACTO"
+    ],
+    "Yakıt & Ulaşım": [
+      "AYTEMIZ",
+      "AYTEMİZ",
+      "OPET",
+      "SHELL",
+      "PETROL",
+      "BP ",
+      "OBİLET",
+      "OBILET",
+      "İETT",
+      "KENTKART",
+      "OTOBÜS"
+    ],
+    "Nakit Çekim": [
+      "PARA ÇEKME",
+      "PARA CEKME",
+      "ATM"
+    ],
+    "Finans & Hizmet": [
+      "FINDEKS",
+      "FİNDEKS",
+      "KOMİSYON",
+      "VERGİ",
+      "BSMV"
+    ]
+  },
+  "bankalar": [
+    "Akbank",
+    "Ziraat Bankası",
+    "Yapı Kredi",
+    "Garanti BBVA",
+    "İş Bankası",
+    "Denizbank",
+    "Enpara / QNB",
+    "Diğer"
+  ],
+  "hedef_kumbara": {
+    "ad": "Acil Durum / Hedef Fonu",
+    "hedef_tutar": 25000.0,
+    "baslangic_birikim": 0.0,
+    "kaynak": "donem_artan_ve_yatirim"
+  }
+}
